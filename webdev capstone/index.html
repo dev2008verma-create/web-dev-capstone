@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - Online Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>LearnHub</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#about">About</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <h2>Learn New Skills Online</h2>
+                <p>Improve your knowledge and learn useful skills from the comfort of your home.</p>
+                <a href="#courses" class="btn">Explore Courses</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&auto=format&fit=crop" alt="Students studying together">
+        </section>
+
+        <!-- Courses Section -->
+        <section class="section" id="courses">
+            <h2>Our Popular Courses</h2>
+            <p class="section-intro">Choose a course and start learning today.</p>
+
+            <div class="course-container">
+                <article class="course-card">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop" alt="Laptop used for web development">
+                    <div class="card-content">
+                        <h3>Web Development</h3>
+                        <p>Learn HTML, CSS and the basics of building websites.</p>
+                        <p class="price">Price: ₹999</p>
+                        <a href="#contact" class="btn">Enquire Now</a>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&auto=format&fit=crop" alt="Graphic design workspace">
+                    <div class="card-content">
+                        <h3>Graphic Designing</h3>
+                        <p>Learn design basics and create attractive graphics.</p>
+                        <p class="price">Price: ₹799</p>
+                        <a href="#contact" class="btn">Enquire Now</a>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&auto=format&fit=crop" alt="People working on a marketing plan">
+                    <div class="card-content">
+                        <h3>Digital Marketing</h3>
+                        <p>Understand social media, online ads and marketing.</p>
+                        <p class="price">Price: ₹899</p>
+                        <a href="#contact" class="btn">Enquire Now</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about" id="about">
+            <div>
+                <h2>Why Choose LearnHub?</h2>
+                <p>LearnHub is an online learning platform where students can learn new skills at their own speed.</p>
+                <ul>
+                    <li>Easy-to-understand lessons</li>
+                    <li>Learn from anywhere</li>
+                    <li>Affordable course prices</li>
+                    <li>Learn at your own pace</li>
+                </ul>
+            </div>
+            <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=700&auto=format&fit=crop" alt="Student learning using a laptop">
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="section" id="reviews">
+            <h2>Student Reviews</h2>
+            <div class="review-container">
+                <article class="review-card">
+                    <p>"The courses are simple and easy to understand. I learned a lot."</p>
+                    <h3>- Rahul</h3>
+                </article>
+                <article class="review-card">
+                    <p>"I liked the web development course. It helped me understand HTML and CSS."</p>
+                    <h3>- Priya</h3>
+                </article>
+                <article class="review-card">
+                    <p>"Good platform for beginners who want to learn new skills."</p>
+                    <h3>- Aman</h3>
+                </article>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="section pricing">
+            <h2>Our Membership Plan</h2>
+            <div class="price-box">
+                <h3>Monthly Plan</h3>
+                <p class="big-price">₹499 / month</p>
+                <ul>
+                    <li>Access to online courses</li>
+                    <li>Study at your own speed</li>
+                    <li>Course learning material</li>
+                </ul>
+                <a href="#contact" class="btn">Get Started</a>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="section contact" id="contact">
+            <h2>Contact Us</h2>
+            <p>If you have any questions, fill out the form below.</p>
+
+            <form action="#" method="get">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="course">Select Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">Choose a course</option>
+                    <option value="web-development">Web Development</option>
+                    <option value="graphic-designing">Graphic Designing</option>
+                    <option value="digital-marketing">Digital Marketing</option>
+                </select>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message"></textarea>
+
+                <button type="submit" class="btn">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 LearnHub. All Rights Reserved.</p>
+        <p>Email: learnhub@example.com</p>
+        <p>
+            <a href="https://www.instagram.com/">Instagram</a> |
+            <a href="https://www.linkedin.com/">LinkedIn</a>
+        </p>
+    </footer>
+
+</body>
+</html>
